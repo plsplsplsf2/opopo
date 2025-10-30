@@ -1,0 +1,161 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+body {
+    background-color: rgb(255, 229, 182);
+	display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.header {
+    margin-top: 1%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.doma {
+    height: 100px;
+    width: 494px;
+    border-radius: 7%;
+    transition: 1s;
+}    
+.doma:hover {
+    height: 102px;
+    width: 499px;
+}
+
+.he {
+    color:rgb(255, 118, 113);
+}
+.dlaau {
+    color:rgb(165, 118, 61);
+    font-size: 16px;
+    transition: 1s;
+}
+.au {
+    margin: 5px;
+    width: 300px;
+    height: 54px;
+}
+.section {
+    background-color: white;
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    border-radius: 5%;
+    padding: 33px;
+    flex-direction: column;
+    font-size: 19px;
+    color:#943731
+}
+.text {
+    font-size: 27px;
+}
+.dokumenti {
+    padding: 5px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.silka {
+    text-decoration: none;
+    color: #ffffff;
+    border-radius: 40px;
+    padding: 10px 17px;
+    background-color: rgb(102 151 92);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 1s;
+    margin-top: 10px;
+}
+.silka:hover {
+    background-color: #bb362f;
+    color: black;
+}
+.a {
+    text-decoration: none;
+    color:#c7534c;
+}
+.foto {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding-top: 8px;
+}
+.foto .footo {
+    border-radius: 5%;
+	width: 200px;
+    height: 126px;
+    cursor: pointer;
+    transition: 1s;
+}
+.footo:hover {
+    width: 205px;
+    height: 131px;
+} 
+.goda {
+    padding: 3px;
+    margin-top:7px;
+    color: rgb(187 95 92);
+    background-color: #d5ceab;
+    border-radius: 7px;
+    text-decoration: none;
+}
+.dlaa {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.footer {
+    text-align: center;
+    margin: 10px;
+    color:rgb(100, 45, 43);
+    padding-left: 20%;
+    padding-right: 20%;
+}
+@media screen and (max-width: 530px) {
+    .doma {
+        height: 77px;
+        width: 320px;
+    }
+    .he {
+        font-size: 19px;
+    }
+   .au {
+    width: 227px;
+    height: 20px;
+   }
+}
+@media screen and (max-width: 350px) {
+.doma {
+    height: 53px;
+    width: 164px;
+
+}
+.he {
+    font-size: 10px;
+
+}
+.dlaau {
+    font-size: 8px;
+}
+.au {
+    width: 172px;
+    height: 14px;
+}
+.footo {
+    width: 100px;
+    height: 84px;
+}
+}
+@media screen and (max-width: 300px){
+   .footo {
+    display: none;
+   }
+}
